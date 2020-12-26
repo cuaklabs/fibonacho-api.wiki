@@ -2,7 +2,7 @@
 
 - Node.JS 12,14 + Typescript
 - IoC -> Inversify
-- Mocha.js + Chai.js for testing
+- Jest for testing
 - OpenAPI for API docs
 - Postman
 - Logging library -> pino
@@ -11,6 +11,5 @@
 - REST
 - express.js
 - MongoDB + MongoDB Node.js driver (https://www.npmjs.com/package/mongodb) - migrations TBD
-- Mock/stubs??? TBD
 - Docker + Docker-compose
 - Sentry as an error reporting service
